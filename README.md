@@ -10,11 +10,21 @@
 
 ### 📂 Public repositories
 
-- 🎓 Academic repositories
-<!-- List academic repositories -->
-
-- 🖥️ Professional repositories
 <!-- List professional repositories -->
+- 🖥️ Featured and professional repositories
+  - **PFM - Conquer Blocks - Application web based "ProjectFlow" for project and workflow management, built with Django and Python, and deployed on Render.** ( [Video](https://www.youtube.com/watch?v=qCQFoLZ9oIQ) · [Live](https://projectflow-uoj0.onrender.com) · [Repo](https://github.com/SLobatoG/django-proyecto-final-projectflow-app) )
+
+<!-- List academic repositories -->
+- 🎓 Academic repositories
+  - **CSS01 - Conquer Blocks - Landing page Header Spa & beauty** ( [Live](https://slobatog.github.io/css-entregable-01-header-spabeauty/) · [Repo](https://github.com/SLobatoG/css-entregable-01-header-spabeauty) )
+  - **CSS02 - Conquer Blocks - Landing page Online forum Gathsession** ( [Live]( https://slobatog.github.io/css-entregable-02-header-gathsession/) · [Repo]( https://github.com/SLobatoG/css-entregable-02-header-gathsession) )
+  - **CSS03 - Conquer Blocks - Landing page responsive modern art gallery website** ( [Live]( https://slobatog.github.io/css-entregable-03-header-artgallery/) · [Repo]( https://github.com/SLobatoG/css-entregable-03-header-artgallery) )
+  - **CSS04 - Conquer Blocks - Landing page responsive portfolio Adam Keyes** ( [Live]( https://slobatog.github.io/css-entregable-04-portfolio/) · [Repo]( https://github.com/SLobatoG/css-entregable-04-portfolio) )
+  - **CSS05 - Conquer Blocks - Landing page project HTML with styles** ( [Live]( https://slobatog.github.io/css-entregable-05-conquerblocks/) · [Repo]( https://github.com/SLobatoG/css-entregable-05-conquerblocks) )
+  - **JS01 - Conquer Blocks – Some JavaScript exercices** ( [Live]( https://slobatog.github.io/js-entregable-01-conjunto-de-ejercicios/) · [Repo]( https://github.com/SLobatoG/js-entregable-01-conjunto-de-ejercicios) )
+  - **JS02 - Conquer Blocks – Sudoku solver** ( [Live]( https://slobatog.github.io/js-entregable-02-sudoku-solver/) · [Repo]( https://github.com/SLobatoG/js-entregable-02-sudoku-solver) )
+  - **REACT01 - Conquer Blocks – Some REACT exercices** ( [Live]( https://slobatog.github.io/react_entregable01_conjunto-de-ejercicios/) · [Repo]( https://github.com/SLobatoG/react_entregable01_conjunto-de-ejercicios) )
+  - **REACT05 - Conquer Blocks – Interactive App Pokedex** ( [Live]( https://slobatog.github.io/react-entregable-05-pokedex-app/) · [Repo]( https://github.com/SLobatoG/react-entregable-05-pokedex-app) )
 
 ### 🛠️ Tech Stack
 
